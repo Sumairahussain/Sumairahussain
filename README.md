@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sumaira 👋
 
-<!--
-**Sumairahussain/Sumairahussain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer | Graphic Designer | Digital Marketing Expert | Instructor**
+📍 Karachi, Pakistan
 
-Here are some ideas to get you started:
+I'm an instructor at **SOS Technical Training Institute (SOS TTI)**, where I teach:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 **Web Designing & Development**
+- 🎨 **Graphic Design & Computer Graphics**
+- 💻 **Computer Operator**
+- 📈 **Digital Marketing**
+
+## 🛠 Skills
+**Web:** HTML • CSS • JavaScript • PHP • MySQL • WordPress
+**Design:** Photoshop • Illustrator • Canva
+**Office:** MS Word • Excel • PowerPoint
+**Marketing:** SEO • Social Media • Content Creation
+
+## 🌐 Links
+- Portfolio: https://sumairahussain.github.io/sumaira/
+- YouTube: https://youtube.com/@sumairadigitalskills?si=8sOBjzIdsq4Vjbcp
+- Email: contacttosumaira786@gmail.com
+
+## 📚 Currently
+Teaching students and building real projects.
