@@ -21,8 +21,14 @@ Adobe Illustrator • Adobe Photoshop • Adobe InDesign • Adobe Premiere Pro 
 ### 📈 Digital Marketing
 Social Media Marketing • Ads Campaigns • WordPress • Content Creation
 
-### 💻 Office
-MS Word • Excel • PowerPoint
+### 💻 Computer Operator
+MS Word • Excel • PowerPoint • InPage • Typing • Computer Troubleshooting • Internet & Email
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**Mindset Technology**](https://mindsettechnology.net/) | Business website for a Karachi-based company selling industrial printers, inks and spare parts, with CCTV and automation services | WordPress, Elementor |
 
 ## 🌐 Links
 - Portfolio: https://sumairahussain.github.io/sumaira/
