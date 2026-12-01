@@ -11,14 +11,23 @@ I'm an instructor at **SOS Technical Training Institute (SOS TTI)**, where I tea
 - 📈 **Digital Marketing**
 
 ## 🛠 Skills
-**Web:** HTML • CSS • JavaScript • PHP • MySQL • WordPress
-**Design:** Photoshop • Illustrator • Canva
-**Office:** MS Word • Excel • PowerPoint
-**Marketing:** SEO • Social Media • Content Creation
+
+### 🌐 Web Development
+HTML • CSS • Tailwind CSS • Bootstrap • JavaScript • jQuery • PHP • MySQL • WordPress
+
+### 🎨 Graphic Design
+Adobe Illustrator • Adobe Photoshop • Adobe InDesign • Adobe Premiere Pro • Canva
+
+### 📈 Digital Marketing
+Social Media Marketing • Ads Campaigns • WordPress • Content Creation
+
+### 💻 Office
+MS Word • Excel • PowerPoint
 
 ## 🌐 Links
 - Portfolio: https://sumairahussain.github.io/sumaira/
-- YouTube: https://youtube.com/@sumairadigitalskills?si=8sOBjzIdsq4Vjbcp
+- YouTube: https://youtube.com/@sumairadigitalskills
+- LinkedIn: https://www.linkedin.com/in/sumaira-hussain-762867214
 - Email: contacttosumaira786@gmail.com
 
 ## 📚 Currently
